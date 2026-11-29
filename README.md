@@ -144,11 +144,15 @@ src="https://github.com/dominopoisonlover/meowmeow/blob/f82f2ab3b31ac39dcc4a059d
 
 <br> 　　　　　　　　　　　　﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ . 🍋‍🟩🐇
 
-## Pink List 💌📍
-　　　　　　　　　　　　<img src="https://github.com/dominopoisonlover/ssss/blob/2f0292c381353e808857d7e5f86f0114f3820ee9/%CB%97%CB%8B%CB%8F%20%F0%9D%92%9C%F0%9D%93%85%F0%9D%92%BD%F0%9D%93%87%E2%84%B4%F0%9D%92%B9%F0%9D%92%BE%F0%9D%93%89%E2%84%AF%20%F0%9D%93%8C%E2%84%B4%F0%9D%93%87%F0%9D%93%88%F0%9D%92%BD%F0%9D%92%BE%F0%9D%93%85%20%CB%8E%CB%8A%CB%97.gif" width="467">
+## 💌📍
 
 
-　　　　　　　　　　　　　﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
+<br> 　　　　　　　　　　　　　　　𝙋𝙞𝙣𝙠 𝙇𝙞𝙨𝙩 ‎ . ݁⋆ ۶ৎ ݁˖ . ݁ 🍡
+            
+　　　　　　　　　　　　　　　　　　<img src="https://github.com/dominopoisonlover/ssss/blob/2f0292c381353e808857d7e5f86f0114f3820ee9/%CB%97%CB%8B%CB%8F%20%F0%9D%92%9C%F0%9D%93%85%F0%9D%92%BD%F0%9D%93%87%E2%84%B4%F0%9D%92%B9%F0%9D%92%BE%F0%9D%93%89%E2%84%AF%20%F0%9D%93%8C%E2%84%B4%F0%9D%93%87%F0%9D%93%88%F0%9D%92%BD%F0%9D%92%BE%F0%9D%93%85%20%CB%8E%CB%8A%CB%97.gif" width="467">
+
+
+　　　　　　　　　　　　　﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ ݁ ˖Ი𐑼⋆ 📌
 
 <!--
 **dominopoisonlover/dominopoisonlover** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
