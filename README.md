@@ -98,7 +98,7 @@ src="https://github.com/dominopoisonlover/onlylove/blob/97b2cdfb989b9f228b393ec0
 <br> 　　　　　　　　　𝘈𝘯𝘥 𝘥𝘰 𝘯𝘰𝘵 𝘤𝘰𝘱𝘺 𝘮𝘺 𝘪𝘥𝘦𝘢𝘴 𝘰𝘳 𝘴𝘬𝘪𝘯𝘴 𝘸𝘪𝘵𝘩𝘰𝘶𝘵 𝘮𝘺 𝘱𝘦𝘳𝘮𝘪𝘴𝘴𝘪𝘰𝘯
 <br> 　　　　　　　　　　　　　　𝘼𝙛𝙠 𝟮𝟰/𝟳 𝙤𝙣 𝙎𝙖𝙛𝙚 𝙣𝙤𝙩 𝙢𝙖𝙣𝙮 𝙧𝙚𝙥𝙡𝙞𝙚𝙨. 📍
 
-　　　　　　　　　　　　　　　　　　　.[𝘗𝘪𝘯](https://pin.it/1qIXz25D5)
+　　　　　　　　　　　　　　　　　　　　　.[𝘗𝘪𝘯](https://pin.it/1qIXz25D5)
 
 
                    
