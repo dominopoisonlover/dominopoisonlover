@@ -162,11 +162,15 @@ src="https://github.com/dominopoisonlover/meowmeow/blob/f82f2ab3b31ac39dcc4a059d
 
 <br> 　　　　　　　　　　　@𝘝𝘪𝘯𝘵𝘦𝘚𝘦𝘢 . 
 
+<br> 　　　　　　　　　　　　　　　　　　　˚˖𓍢ִ໋🦢˚
+
 <br> 　　　　　　　　　　　　　　　　　　　　　　　　　　@𝘏𝘶𝘺𝘧𝘯𝘩𝘛𝘩𝘪𝘦𝘦𝘯𝘋𝘪𝘪 .
 
 <br> 　　　　　　　　　　　　　　@𝘚𝘦𝘳𝘦𝘯𝘢𝘓𝘰𝘷𝘦𝘳 .
 
 <br> 　　　　　　　　　　　　　　　　　　　　　　　@𝘞𝟦𝘚𝘏𝟥𝘙𝘊𝘈𝘕𝘞𝟦𝘓𝘒 . 
+
+<br> 　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　˚˖𓍢ִ໋⭐˚
 
 　　　　　　　　　　　　　　<img src="https://github.com/dominopoisonlover/ssss/blob/2f0292c381353e808857d7e5f86f0114f3820ee9/8b959cfd-b681-4a12-bd04-0ad8f574c478.gif" width="250">
 
@@ -174,13 +178,19 @@ src="https://github.com/dominopoisonlover/meowmeow/blob/f82f2ab3b31ac39dcc4a059d
 
 <br> 　　　　　　　　　　　　　　　𝘏𝘶𝘯𝘹 .  ‎ꫂ᭪݁
 
+　　　　　　　　　　　　　　🕸️๋࣭ ⭑
+
 <br> 　　　　　　　　　　　　　　　　　𝘡𝘺𝘳𝘦𝘯 .  ‎ꫂ᭪݁
 
 <br> 　　　　　　　　　　　　　　𝘒𝘢𝘵𝘵𝘪𝘦 . 𝘋𝘪𝘭 . 𝘊𝘩𝘶𝘱  ‎ꫂ᭪݁ 
 
+　　　　　　　　　　　　　　　　　　　　　　　　🐖 ⭑
+
 <br>　　　　　　　　　　　　　𝘏𝘦𝘷𝘺 . 𝘕𝘦𝘴𝘴 ‎ꫂ᭪݁
 
 <br> 　　　　　　　　　　　　　　　　　　　　　　𝘑𝘢𝘺 . 𝘔𝘰𝘳𝘪𝘴 . 𝘓𝘢𝘸𝘷  ‎ꫂ᭪݁
+
+　　　　　　　　　　　　　˚˖𓍢ִ໋🐌˚
 
 <br> 　　　　　　　　　　𝘠𝘶𝘳𝘪 . 𝘎𝘷𝘦𝘯 . 𝘒𝘦𝘯 . 𝘏𝘢𝘯  ‎ꫂ᭪݁
 
