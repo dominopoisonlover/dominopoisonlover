@@ -144,6 +144,22 @@ src="https://github.com/dominopoisonlover/meowmeow/blob/f82f2ab3b31ac39dcc4a059d
 
 <br> 　　　　　　　　　　　﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ . 🍋‍🟩🐇
 
+
+
+
+
+
+<details>
+<summary>Fandom</summary>
+
+𝙍𝙤𝙗𝙡𝙤𝙭<br>
+𝙁𝙤𝙧𝙨𝙖𝙠𝙚𝙣<br>
+𝘼𝙤𝙫/𝙃𝙤𝙠<br>
+𝘽𝙡𝙤𝙘𝙠 𝙩𝙖𝙡𝙚𝙨<br>
+𝘽𝙖𝙙 𝙩𝙝𝙞𝙣𝙜𝙨<br>
+𝙃𝙖𝙥𝙥𝙮 𝙩𝙧𝙚𝙚 𝙛𝙧𝙞𝙚𝙣𝙙𝙨
+
+</details>
 <!--
 **dominopoisonlover/dominopoisonlover** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
