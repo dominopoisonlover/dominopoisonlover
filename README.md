@@ -194,6 +194,10 @@ src="https://github.com/dominopoisonlover/meowmeow/blob/f82f2ab3b31ac39dcc4a059d
 
 <br> 　　　　　　　　　　𝘠𝘶𝘳𝘪 . 𝘎𝘷𝘦𝘯 . 𝘒𝘦𝘯 . 𝘏𝘢𝘯  ‎ꫂ᭪݁
 
+<br> 　　　　　　　　　　　　　　　　　　　　　　　　　𝘋𝘢𝘯𝘪𝘦𝘭 . 𝘎𝘢𝘴𝘧𝘶 . 𝘒𝘢𝘸𝘷 ‎ꫂ᭪݁
+
+　　　　　　　　　　　　　　　　　　　　ִֶָ🪽་༘
+
 
 　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　<img src="https://github.com/dominopoisonlover/ssss/blob/2f0292c381353e808857d7e5f86f0114f3820ee9/7f26c056-f666-4c8b-a594-378dda1406c3.gif" width="350">
 
