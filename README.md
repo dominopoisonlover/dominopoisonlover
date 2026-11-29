@@ -157,7 +157,7 @@ src="https://github.com/dominopoisonlover/meowmeow/blob/f82f2ab3b31ac39dcc4a059d
 
 <br> 　　　　　　　　　@𝘬𝘴𝘮𝘪𝘢𝘰𝟥𝟨𝟩 🐇
 <br> 　　　　　　　　　　　@𝘝𝘪𝘯𝘵𝘦𝘚𝘦𝘢 . 
-　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　<img src="https://github.com/dominopoisonlover/ssss/blob/2f0292c381353e808857d7e5f86f0114f3820ee9/8b959cfd-b681-4a12-bd04-0ad8f574c478.gif" width="250">
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　<img src="https://github.com/dominopoisonlover/ssss/blob/2f0292c381353e808857d7e5f86f0114f3820ee9/8b959cfd-b681-4a12-bd04-0ad8f574c478.gif" width="250">
 
 <!--
 **dominopoisonlover/dominopoisonlover** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
