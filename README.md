@@ -75,6 +75,23 @@ src="https://github.com/dominopoisonlover/onlylove/blob/97b2cdfb989b9f228b393ec0
 src="https://github.com/dominopoisonlover/Chim/blob/d8a6fa41042450afa77608c0eaca89c7d18a8ea6/Forsaken%20Roblox%20Fat%20GIF%20%E2%80%93%20Forsaken%20roblox%20Fat%201x1%20x%201x1%20%E2%80%93%20Kha%CC%81m%20pha%CC%81%20va%CC%80%20chia%20se%CC%89%20GIF.gif" />
 
 
+
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　<details>
+　　　　　　　　　　　　　　　　　　　　　　　　<summary>Fandom</summary>
+
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　𝙍𝙤𝙗𝙡𝙤𝙭<br>
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　𝙁𝙤𝙧𝙨𝙖𝙠𝙚𝙣<br>
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　𝘼𝙤𝙫/𝙃𝙤𝙠<br>
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　𝘽𝙡𝙤𝙘𝙠 𝙩𝙖𝙡𝙚𝙨<br>
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　𝘽𝙖𝙙 𝙩𝙝𝙞𝙣𝙜𝙨<br>
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　𝙃𝙖𝙥𝙥𝙮 𝙩𝙧𝙚𝙚 𝙛𝙧𝙞𝙚𝙣𝙙𝙨
+
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　</details>
+
+
+
+
+
 <br> 　　　　　　　　　　　　　　　　　　　　𝘔𝘺 𝘧𝘢𝘷 𝘰𝘵𝘱
 <br>　　　　𝘈𝘻𝘶𝘵𝘪𝘮𝘦 . 𝘗𝘪𝘻𝘻𝘢𝘵𝘪𝘮𝘦 . 𝘗𝘪𝘻𝘻𝘢𝘤𝘰𝘭𝘢 . 𝘍𝘳𝘰𝘻𝘦𝘯𝘣𝘶𝘨𝘦𝘳 . 𝟣𝘹𝘕𝘰𝘰𝘣 . 𝘍𝘳𝘰𝘻𝘦𝘯𝘧𝘭𝘰𝘸𝘦𝘳 . 𝘐𝘤𝘩𝘢𝘯𝘤𝘦 . 𝘈𝘯𝘺𝘰𝘵𝘱
 <br> 　(˶ᵔ ᵕ ᵔ˶) ‹𝟹
@@ -148,18 +165,6 @@ src="https://github.com/dominopoisonlover/meowmeow/blob/f82f2ab3b31ac39dcc4a059d
 
 
 
-
-<details>
-<summary>Fandom</summary>
-
-𝙍𝙤𝙗𝙡𝙤𝙭<br>
-𝙁𝙤𝙧𝙨𝙖𝙠𝙚𝙣<br>
-𝘼𝙤𝙫/𝙃𝙤𝙠<br>
-𝘽𝙡𝙤𝙘𝙠 𝙩𝙖𝙡𝙚𝙨<br>
-𝘽𝙖𝙙 𝙩𝙝𝙞𝙣𝙜𝙨<br>
-𝙃𝙖𝙥𝙥𝙮 𝙩𝙧𝙚𝙚 𝙛𝙧𝙞𝙚𝙣𝙙𝙨
-
-</details>
 <!--
 **dominopoisonlover/dominopoisonlover** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
