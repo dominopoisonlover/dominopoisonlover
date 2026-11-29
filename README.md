@@ -81,6 +81,7 @@ src="https://github.com/dominopoisonlover/Chim/blob/d8a6fa41042450afa77608c0eaca
 <br> 　　　　　　　　　　　　　𝘐'𝘮 𝘢𝘭𝘸𝘢𝘺𝘴 𝘤𝘰𝘮𝘧𝘰𝘳𝘵𝘢𝘣𝘭𝘦 𝘸𝘪𝘵𝘩 𝘦𝘷𝘦𝘳𝘺𝘰𝘯𝘦'𝘴 𝘴𝘩𝘪𝘱
 <br> 　　　　　　　　　　　　　　　　　　　　　𝘕𝘰𝘵𝘱 
 <br> 　　　　　　　　　　𝘋𝘰𝘶𝘣𝘭𝘦𝘧𝘦𝘥𝘰𝘳𝘢 . 𝟣𝘹𝘥𝘰𝘦 . 𝘱𝘰𝘪𝘴𝘰𝘯𝘣𝘶𝘨𝘦𝘳 . 𝟣𝘹𝘷𝘦𝘦 𝘢𝘯𝘥 𝘢𝘭𝘭 𝟣𝘹 
+<br> 　　　　　　　　　　　　　　　(𝙊𝙣𝙡𝙮 𝙢𝙮 𝙛𝙧𝙞𝙚𝙣𝙙𝙨 𝙖𝙧𝙚 𝙖𝙡𝙡𝙤𝙬𝙚𝙙)
 
 　 　　　　　　　　<img width="731" height="583" alt="image" 
 src="https://github.com/dominopoisonlover/onlylove/blob/97b2cdfb989b9f228b393ec03dab6c2230288b93/2ef97b52-e195-41d4-a32d-25105e03f948.jpeg" />
