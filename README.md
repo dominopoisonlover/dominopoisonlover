@@ -72,7 +72,7 @@ src="https://github.com/dominopoisonlover/onlylove/blob/97b2cdfb989b9f228b393ec0
 <br> 　　　　　　　　　　　　　　　𝘏𝘪 . 𝘠𝘰𝘶 𝘤𝘢𝘯 𝘤𝘢𝘭𝘭 𝘮𝘦 𝘟𝘢𝘺𝘢 𝘰𝘳 𝘟𝘪𝘢𝘰⊹ ࣪ ˖ ໒꒱
 <br>　　　　 　　　　　　　　　　　　　　　　𝘏𝘦𝘳/𝘏𝘪𝘮 
 <br>　　　　　　　　　　　　　　　　　　　𝘉𝘪𝘳𝘵𝘩𝘥𝘢𝘺 𝟤𝟤-𝟢𝟫
-<br>　　　　　　　　　　　　　　　　　　 𝘚𝘱𝟨𝘸𝟧 , 𝘚𝘰𝟦𝘸𝟧
+<br>　　　　　　　　　　　　　　　　　　 𝘚𝘱𝟨𝘸𝟧 , 𝘚𝘰𝟦𝘸𝟧 ഒ·˚
 <br>　　　　　　　　　　　　　　　　　　　　　𝘔𝘉𝘛𝘐
 <br>　　　　　　　　　　　　　　　　　　　　𝘗𝘢𝘯𝘴𝘦𝘹𝘶𝘢𝘭 
 <br>　　　　　　　　　　　　　　　　　　　𝘊𝘰𝘭𝘰𝘳 . 🤍🖤🩵
@@ -213,7 +213,7 @@ src="https://github.com/dominopoisonlover/meowmeow/blob/f82f2ab3b31ac39dcc4a059d
 
 <br> 　　　　　　　　　　𝘠𝘶𝘳𝘪 . 𝘎𝘷𝘦𝘯 . 𝘒𝘦𝘯 . 𝘏𝘢𝘯  ‎ꫂ᭪݁
 
-<br> 　　　　　　　　　　　　　　　　　　　　　　　　　𝘋𝘢𝘯𝘪𝘦𝘭 . 𝘎𝘢𝘴𝘧𝘶 . 𝘒𝘢𝘸𝘷 ‎ꫂ᭪݁
+<br> 　　　　　　　　　　　　　　　　　　　　　　　　　𝘋𝘢𝘯𝘪𝘦𝘭 . 𝘎𝘢𝘴𝘧𝘶 . 𝘒𝘢𝘸𝘷 . 𝘊𝘢𝘱𝘺 ‎ꫂ᭪݁
 
 　　　　　　　　　　　　　　　　　　　　ִֶָ🪽་༘
 
