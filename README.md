@@ -72,7 +72,7 @@ src="https://github.com/dominopoisonlover/onlylove/blob/97b2cdfb989b9f228b393ec0
 <br> 　　　　　　　　　　　　　　　𝘏𝘪 𝘠𝘰𝘶 𝘤𝘢𝘯 𝘤𝘢𝘭𝘭 𝘮𝘦 𝘟𝘢𝘺𝘢 𝘰𝘳 𝘟𝘪𝘢𝘰⊹ ࣪ ˖ ໒꒱
 <br>　　　　 　　　　　　　　　　　　　　　　𝘏𝘦𝘳/𝘏𝘪𝘮 
 <br>　　　　　　　　　　　　　　　　　　　𝘉𝘪𝘳𝘵𝘩𝘥𝘢𝘺 𝟤𝟤-𝟢𝟫
-<br>　　　　　　　　　　　　　　　　　　　　 𝘚𝘱𝟨𝘸𝟧
+<br>　　　　　　　　　　　　　　　　　　 𝘚𝘱𝟨𝘸𝟧 , 𝘚𝘰𝟦𝘸𝟧
 <br>　　　　　　　　　　　　　　　　　　　　　𝘔𝘉𝘛𝘐
 <br>　　　　　　　　　　　　　　　　　　　　𝘗𝘢𝘯𝘴𝘦𝘹𝘶𝘢𝘭 
 <br>　　　　　　　　　　　　　　　　　　　𝘊𝘰𝘭𝘰𝘳 . 🤍🖤🩵
