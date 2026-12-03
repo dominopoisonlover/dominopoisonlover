@@ -30,22 +30,13 @@ src="https://github.com/dominopoisonlover/tsuw3ixaya/blob/fe55158aa073d36694b95f
 <img width="731" height="583" alt="image"   
 src="https://github.com/dominopoisonlover/onlylove/blob/97b2cdfb989b9f228b393ec03dab6c2230288b93/d34a3b2a-0a31-4034-ab81-7c96882e27b3.jpeg" />
 
-## Lian iuu
+## 💥
 
 　　　<img src="https://github.com/dominopoisonlover/hmm/blob/a6e6b5bb1ac26e4cb327d1ce32bdaa9ae213f266/Parrot.gif" width="178">
  
   
 　　　　　　　<img src="https://github.com/dominopoisonlover/hmm/blob/a6e6b5bb1ac26e4cb327d1ce32bdaa9ae213f266/Parrot.gif" width="138">
 
-
-<br> 　　　　　　　　　　　　　　　𝙇𝙤𝙫𝙚 𝙡𝙤𝙫𝙚 𝙢𝙮 𝙛𝙖𝙩 𝙩𝙞𝙜𝙚𝙧 🐅 
-
-
-<br> 　　　　　　　　　　　　　　　　　　　　　﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ 🍃 .
-　　　　　　　　　　　　　　　　　　　　　　　　　　<img src="https://github.com/dominopoisonlover/hmm/blob/a6e6b5bb1ac26e4cb327d1ce32bdaa9ae213f266/sparkles.gif" width="50
-                          145">
-                          
-              
 　　　　　　　　　  <img src="https://github.com/dominopoisonlover/meowmeow/blob/c344289a2de7084f4a90db64dffeb02f0181743d/orca-image--1613003188.jpeg.jpeg" width="290">
 
 <br> 　　　　　　　　　𝘔𝘺 𝘵𝘪𝘨𝘦𝘳 𝘧𝘢𝘵𝘵 🐯 ☘️
