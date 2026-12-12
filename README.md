@@ -92,6 +92,8 @@ src="https://github.com/dominopoisonlover/onlylove/blob/97b2cdfb989b9f228b393ec0
 <br> 　　　　　　　　　　　　　　𝘼𝙛𝙠 𝟮𝟰/𝟳 𝙤𝙣 𝙎𝙖𝙛𝙚 𝙣𝙤𝙩 𝙢𝙖𝙣𝙮 𝙧𝙚𝙥𝙡𝙞𝙚𝙨. 📍
 <br>　　　　　　　𝗣𝗟𝗦 𝗗𝗢𝗡'𝗧 𝗝𝗢𝗞𝗘 𝗔𝗥𝗢𝗨𝗡𝗗 𝗪𝗜𝗧𝗛 𝗦𝗘𝗡𝗦𝗜𝗧𝗜𝗩𝗘 𝗧𝗢𝗣𝗜𝗖𝗦 𝗪𝗜𝗧𝗛 𝗠𝗘. 
 <br> 　　　　　𝗜 𝗗𝗢𝗡'𝗧 𝗟𝗜𝗞𝗘 𝗬𝗢𝗨 𝗖𝗢𝗡𝗦𝗧𝗔𝗡𝗧𝗟𝗬 𝗔𝗖𝗧𝗜𝗡𝗚 𝗜𝗡 𝗦𝗘𝗡𝗦𝗜𝗧𝗜𝗩𝗘 𝗔𝗡𝗗 𝟭𝟴+ 𝗪𝗔𝗬
+<br> 　　　　　𝘗𝘭𝘦𝘢𝘴𝘦 𝘥𝘰𝘯'𝘵 𝘮𝘦𝘯𝘵𝘪𝘰𝘯 𝘴𝘩𝘪𝘱𝘴 𝘪 𝘥𝘰𝘯'𝘵 𝘭𝘪𝘬𝘦 𝘣𝘦𝘤𝘢𝘶𝘴𝘦 𝘪𝘵 𝘮𝘢𝘬𝘦𝘴 𝘮𝘦 𝘶𝘯𝘤𝘰𝘮𝘧𝘰𝘳𝘵𝘢𝘣𝘭𝘦 
+<br>　　　　　𝘢𝘯𝘥 𝘪 𝘢𝘭𝘴𝘰 𝘥𝘰𝘯'𝘵 𝘭𝘪𝘬𝘦 𝘳𝘰𝘭𝘦𝘱𝘭𝘢𝘺𝘪𝘯𝘨 𝘤𝘩𝘢𝘳𝘢𝘤𝘵𝘦𝘳𝘴 𝘵𝘰𝘨𝘦𝘵𝘩𝘦𝘳 𝘴𝘰 𝘱𝘭𝘴 𝘳𝘦𝘧𝘳𝘢𝘪𝘯 𝘧𝘳𝘰𝘮 𝘥𝘰𝘪𝘯𝘨 𝘴𝘰
 
 　　　　　　　　　　　　　　　　　　　　　.[𝘗𝘪𝘯](https://pin.it/1qIXz25D5)
 
@@ -103,7 +105,7 @@ src="https://github.com/dominopoisonlover/onlylove/blob/97b2cdfb989b9f228b393ec0
 src="https://github.com/dominopoisonlover/onlylove/blob/97b2cdfb989b9f228b393ec03dab6c2230288b93/f1c8c38d-f470-4a53-b206-47e0208048cd.jpeg" />
 
 
-## 1x !!!
+## 1x !!
 
 
 <br> 　　　　　　﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ .　　🍋‍🟩🐇
