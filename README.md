@@ -23,7 +23,7 @@ src="https://github.com/dominopoisonlover/onlylove/blob/95f1d48a13e83145feea9d24
 src="https://github.com/dominopoisonlover/tsuw3ixaya/blob/fe55158aa073d36694b95fb67608854c395c3c8f/k%20wtm.png" />
 <br> 　　　　　　　　　　　　　　　⠀⠀⠀[𝘔𝘺 𝘢𝘵𝘢 🐇](https://weixayaaa.atabook.org)　:　[𝘡𝘺𝘰𝘭𝘰𝘭 🪽](https://eboy.asia/1x1x1x1wife)
 
-　　　　　　　　　　　　<img src="https://github.com/dominopoisonlover/ssss/blob/b6bf44ed2e07ebc1a649831ed127c77ba5a3f22e/forsaken-roblox-forsaken.gif" width="150">
+　　　　　　　　　　　　　　<img src="https://github.com/dominopoisonlover/ssss/blob/b6bf44ed2e07ebc1a649831ed127c77ba5a3f22e/forsaken-roblox-forsaken.gif" width="250">
 
 <br>               　　　　　⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀　　　﹌﹌﹌﹌﹌﹌﹌﹌ . ִֶָ🪽་
 <br> 　　　　　　　　　　　　　　　　⠀⠀　⠀𝘏𝘪 𝘮𝘺 𝘢𝘯𝘨𝘭𝘦  ‎ꫂ᭪݁
