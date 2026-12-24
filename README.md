@@ -25,6 +25,10 @@ src="https://github.com/dominopoisonlover/tsuw3ixaya/blob/fe55158aa073d36694b95f
 
 　　　　　　　　　　　　　　<img src="https://github.com/dominopoisonlover/ssss/blob/b6bf44ed2e07ebc1a649831ed127c77ba5a3f22e/forsaken-roblox-forsaken.gif" width="250">
 
+
+<br>　　　　　　　　　　　　　　　　　Sign ata for meee 📍🐙
+              
+
 <br>               　　　　　⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀　　　﹌﹌﹌﹌﹌﹌﹌﹌ . ִֶָ🪽་
 <br> 　　　　　　　　　　　　　　　　⠀⠀　⠀𝘏𝘪 𝘮𝘺 𝘢𝘯𝘨𝘭𝘦  ‎ꫂ᭪݁
 <br> 　　　　　　　　　　　　　　　　𝘛𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘧𝘰𝘳 𝘷𝘪𝘴𝘪𝘵𝘪𝘯𝘨 𝘮𝘺 𝘱𝘳𝘰𝘧𝘪𝘭𝘦
