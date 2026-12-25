@@ -230,7 +230,7 @@ src="https://github.com/dominopoisonlover/meowmeow/blob/f82f2ab3b31ac39dcc4a059d
 
 <br>　　　　　　　　　　　　𝘋𝘪𝘴 . 𝘔𝘪𝘤𝘩𝘪 . 𝘏𝘢𝘶 . 𝘕𝘨𝘰𝘤  ‎ꫂ᭪݁
 
-<br>　　　　　　　　　　　　　　　　　　　　　　　　　𝘠𝘶𝘳𝘪 . 𝘕𝘪𝘬𝘬𝘰 . 𝘒𝘢𝘻𝘢𝘯 ‎ꫂ᭪݁
+<br>　　　　　　　　　　　　　　　　　　　　　　　　　𝘠𝘶𝘳𝘪 . 𝘕𝘪𝘬𝘬𝘰 . 𝘪𝘯𝘰𝘱 ‎ꫂ᭪݁
 
 
 
