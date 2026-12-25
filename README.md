@@ -125,7 +125,7 @@ src="https://github.com/dominopoisonlover/onlylove/blob/97b2cdfb989b9f228b393ec0
 　　　　　　　　　　　　　　　　　　　.[𝘍𝘢𝘤𝘦𝘣𝘰𝘰𝘬𝘬](https://www.facebook.com/share/1HnvY28STG/)
                  
 　　　　　　　<img width="731" height="583" alt="image" 
-src="https://github.com/dominopoisonlover/onlylove/blob/97b2cdfb989b9f228b393ec03dab6c2230288b93/f1c8c38d-f470-4a53-b206-47e0208048cd.jpeg" />
+src="https://github.com/dominopoisonlover/miart/blob/ce194d749b82cc5bea54ef28ce667418955e44ef/Kh%C3%B4ng%20C%C3%B3%20Ti%C3%AAu%20%C4%90%E1%BB%814_20261225151050.png" />
 
 
 ## 1x !!
