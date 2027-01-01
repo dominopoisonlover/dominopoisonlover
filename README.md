@@ -71,7 +71,7 @@ src="https://github.com/dominopoisonlover/ssss/blob/6b64d5c8db5c4619244bfac2f945
 
 
 　　　　　　　　　　　　　　　　　﹌﹌﹌﹌﹌﹌﹌﹌. ‎ꫂ᭪݁🐰
-                            　　　　　　　　　　　　　　　　　　　　　　　　　　　　(A). Me !! 
+                            　　　　　　　　　　　　　　　　　　　　　　　　　(A). Me !! 
 
 
 <img width="731" height="583" alt="image" 
