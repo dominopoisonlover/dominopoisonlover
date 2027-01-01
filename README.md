@@ -70,6 +70,15 @@ src="https://github.com/dominopoisonlover/ssss/blob/6b64d5c8db5c4619244bfac2f945
 
 
 
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　﹌﹌﹌﹌﹌﹌﹌﹌. ‎ꫂ᭪݁🐰
+
+
+<img width="731" height="583" alt="image" 
+src="https://github.com/dominopoisonlover/miart/blob/e470abf81587aa3c299589e396663db8ddeba1ab/Kh%C3%B4ng%20C%C3%B3%20Ti%C3%AAu%20%C4%90%E1%BB%815_20261230181034.png" />
+
+
+
+
 ## . 
 
 　　　　　　　　　　　　　　　　　　　𝘼𝙗𝙤𝙪𝙩 𝙢𝙚 📍
